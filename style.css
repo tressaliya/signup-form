@@ -1,0 +1,17 @@
+body {
+  background: linear-gradient(135deg, #dbeafe, #f0f9ff);
+  font-family: 'Poppins', sans-serif;
+}
+
+.card {
+  border: none;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
